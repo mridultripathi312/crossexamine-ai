@@ -4,7 +4,7 @@
 
 CrossExamine AI is a Chrome extension that sends one prompt to ChatGPT, Claude and Gemini, has the models critique each other's answers without knowing who wrote them, and asks a model of your choice to act as Judge.
 
-[Install from the Chrome Web Store](CHROME_WEB_STORE_LINK) <!-- VERIFY: replace with your store link -->
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/crossexamine-ai/phijfhgjhdhaopgaeofnbeaolkaombnc) <!-- VERIFY: replace with your store link -->
 
 ---
 
